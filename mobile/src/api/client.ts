@@ -1,7 +1,15 @@
 import { useAuthStore, type MobileUser } from '../store/authStore';
 
-// Override via react-native-config or build config for physical devices; 10.0.2.2 targets host from Android emulator
-export const API_BASE_URL = 'http://10.0.2.2:8080';
+// Default works on physical Android devices via `adb reverse tcp:8080 tcp:8080`
+let apiBaseUrl = 'http://localhost:8080';
+
+export function getApiBaseUrl(): string {
+  return apiBaseUrl;
+}
+
+export function setApiBaseUrl(url: string): void {
+  apiBaseUrl = url.trim().replace(/\/+$/, '');
+}
 
 let refreshPromise: Promise<string | null> | null = null;
 
@@ -12,7 +20,7 @@ async function refreshSession(): Promise<string | null> {
     const rt = await store.getStoredRefreshToken();
     if (!rt) return null;
     try {
-      const res = await fetch(`${API_BASE_URL}/api/v1/auth/refresh`, {
+      const res = await fetch(`${apiBaseUrl}/api/v1/auth/refresh`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ refreshToken: rt }),
@@ -45,17 +53,17 @@ export async function mobileApiFetch<T>(path: string, init: RequestInit = {}): P
     headers.Authorization = `Bearer ${store.accessToken}`;
   }
 
-  let res = await fetch(`${API_BASE_URL}${path}`, { ...init, headers });
+  let res = await fetch(`${apiBaseUrl}${path}`, { ...init, headers });
   if (res.status === 401 && !path.startsWith('/api/v1/auth/')) {
     const newToken = await refreshSession();
     if (newToken) {
       headers.Authorization = `Bearer ${newToken}`;
-      res = await fetch(`${API_BASE_URL}${path}`, { ...init, headers });
+      res = await fetch(`${apiBaseUrl}${path}`, { ...init, headers });
     }
   }
 
   if (!res.ok) {
-    let detail = 'Request failed';
+    let detail = `Request failed (${res.status})`;
     try {
       const pd = await res.json();
       detail = pd.detail || detail;
@@ -70,4 +78,3 @@ export async function mobileApiFetch<T>(path: string, init: RequestInit = {}): P
 }
 
 export { refreshSession };
-
