@@ -1,0 +1,4 @@
+-- Enable required PostgreSQL extensions on initial database creation
+CREATE EXTENSION IF NOT EXISTS pgcrypto;
+CREATE EXTENSION IF NOT EXISTS "uuid-ossp";
+

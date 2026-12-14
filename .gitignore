@@ -1,0 +1,39 @@
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*.crt
+
+# IDE & OS
+.DS_Store
+.idea/
+*.iml
+.vscode/
+*.swp
+
+# Java / Kotlin / Gradle
+backend/.gradle/
+backend/build/
+backend/out/
+*.jar
+*.war
+
+# Node / Web / Mobile
+node_modules/
+web/dist/
+web/.vite/
+mobile/android/app/build/
+mobile/android/.gradle/
+mobile/android/local.properties
+mobile/ios/build/
+mobile/ios/Pods/
+*.log
+npm-debug.log*
+
+# Docker volumes / temp / backups
+.docker/
+tmp/
+backups/
+

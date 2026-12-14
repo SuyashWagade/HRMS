@@ -1,0 +1,61 @@
+{
+  "buildFiles": [
+    "/home/suyash/HRMS/mobile/node_modules/react-native-keychain/android/build/generated/source/codegen/jni/CMakeLists.txt",
+    "/home/suyash/HRMS/mobile/node_modules/react-native-safe-area-context/android/src/main/jni/CMakeLists.txt",
+    "/home/suyash/HRMS/mobile/node_modules/react-native-screens/android/src/main/jni/CMakeLists.txt",
+    "/home/suyash/HRMS/mobile/node_modules/react-native/ReactAndroid/cmake-utils/default-app-setup/CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "/home/suyash/Android/Sdk/cmake/3.22.1/bin/ninja",
+      "-C",
+      "/home/suyash/HRMS/mobile/android/app/.cxx/RelWithDebInfo/44614b5r/x86",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "/home/suyash/Android/Sdk/cmake/3.22.1/bin/ninja",
+    "-C",
+    "/home/suyash/HRMS/mobile/android/app/.cxx/RelWithDebInfo/44614b5r/x86",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "react_codegen_safeareacontext::@7984cd80db47aa7b952a": {
+      "artifactName": "react_codegen_safeareacontext",
+      "abi": "x86",
+      "output": "/home/suyash/HRMS/mobile/android/app/build/intermediates/cxx/RelWithDebInfo/44614b5r/obj/x86/libreact_codegen_safeareacontext.so",
+      "runtimeFiles": [
+        "/home/suyash/.gradle/caches/8.10.2/transforms/8b60b4f75564ac53567672df7a1c9a73/transformed/fbjni-0.6.0/prefab/modules/fbjni/libs/android.x86/libfbjni.so",
+        "/home/suyash/.gradle/caches/8.10.2/transforms/d5037f6fbd65df0db19a8e55cde8bb78/transformed/react-android-0.76.3-release/prefab/modules/jsi/libs/android.x86/libjsi.so",
+        "/home/suyash/.gradle/caches/8.10.2/transforms/d5037f6fbd65df0db19a8e55cde8bb78/transformed/react-android-0.76.3-release/prefab/modules/reactnative/libs/android.x86/libreactnative.so"
+      ]
+    },
+    "react_codegen_rnscreens::@25bcbd507e98d3a854ad": {
+      "artifactName": "react_codegen_rnscreens",
+      "abi": "x86",
+      "output": "/home/suyash/HRMS/mobile/android/app/build/intermediates/cxx/RelWithDebInfo/44614b5r/obj/x86/libreact_codegen_rnscreens.so",
+      "runtimeFiles": [
+        "/home/suyash/.gradle/caches/8.10.2/transforms/d5037f6fbd65df0db19a8e55cde8bb78/transformed/react-android-0.76.3-release/prefab/modules/reactnative/libs/android.x86/libreactnative.so",
+        "/home/suyash/.gradle/caches/8.10.2/transforms/d5037f6fbd65df0db19a8e55cde8bb78/transformed/react-android-0.76.3-release/prefab/modules/jsi/libs/android.x86/libjsi.so",
+        "/home/suyash/.gradle/caches/8.10.2/transforms/8b60b4f75564ac53567672df7a1c9a73/transformed/fbjni-0.6.0/prefab/modules/fbjni/libs/android.x86/libfbjni.so"
+      ]
+    },
+    "appmodules::@6890427a1f51a3e7e1df": {
+      "artifactName": "appmodules",
+      "abi": "x86",
+      "output": "/home/suyash/HRMS/mobile/android/app/build/intermediates/cxx/RelWithDebInfo/44614b5r/obj/x86/libappmodules.so",
+      "runtimeFiles": [
+        "/home/suyash/HRMS/mobile/android/app/build/intermediates/cxx/RelWithDebInfo/44614b5r/obj/x86/libreact_codegen_safeareacontext.so",
+        "/home/suyash/HRMS/mobile/android/app/build/intermediates/cxx/RelWithDebInfo/44614b5r/obj/x86/libreact_codegen_rnscreens.so",
+        "/home/suyash/.gradle/caches/8.10.2/transforms/8b60b4f75564ac53567672df7a1c9a73/transformed/fbjni-0.6.0/prefab/modules/fbjni/libs/android.x86/libfbjni.so",
+        "/home/suyash/.gradle/caches/8.10.2/transforms/d5037f6fbd65df0db19a8e55cde8bb78/transformed/react-android-0.76.3-release/prefab/modules/jsi/libs/android.x86/libjsi.so",
+        "/home/suyash/.gradle/caches/8.10.2/transforms/d5037f6fbd65df0db19a8e55cde8bb78/transformed/react-android-0.76.3-release/prefab/modules/reactnative/libs/android.x86/libreactnative.so"
+      ]
+    },
+    "react_codegen_RNKeychainSpec::@f9a2cb36ebca2de4baf9": {
+      "artifactName": "react_codegen_RNKeychainSpec",
+      "abi": "x86",
+      "runtimeFiles": []
+    }
+  }
+}

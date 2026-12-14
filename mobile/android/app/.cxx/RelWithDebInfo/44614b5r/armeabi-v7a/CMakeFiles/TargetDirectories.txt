@@ -1,0 +1,12 @@
+/home/suyash/HRMS/mobile/android/app/.cxx/RelWithDebInfo/44614b5r/armeabi-v7a/CMakeFiles/appmodules.dir
+/home/suyash/HRMS/mobile/android/app/.cxx/RelWithDebInfo/44614b5r/armeabi-v7a/CMakeFiles/edit_cache.dir
+/home/suyash/HRMS/mobile/android/app/.cxx/RelWithDebInfo/44614b5r/armeabi-v7a/CMakeFiles/rebuild_cache.dir
+/home/suyash/HRMS/mobile/android/app/.cxx/RelWithDebInfo/44614b5r/armeabi-v7a/RNKeychainSpec_autolinked_build/CMakeFiles/react_codegen_RNKeychainSpec.dir
+/home/suyash/HRMS/mobile/android/app/.cxx/RelWithDebInfo/44614b5r/armeabi-v7a/RNKeychainSpec_autolinked_build/CMakeFiles/edit_cache.dir
+/home/suyash/HRMS/mobile/android/app/.cxx/RelWithDebInfo/44614b5r/armeabi-v7a/RNKeychainSpec_autolinked_build/CMakeFiles/rebuild_cache.dir
+/home/suyash/HRMS/mobile/android/app/.cxx/RelWithDebInfo/44614b5r/armeabi-v7a/safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir
+/home/suyash/HRMS/mobile/android/app/.cxx/RelWithDebInfo/44614b5r/armeabi-v7a/safeareacontext_autolinked_build/CMakeFiles/edit_cache.dir
+/home/suyash/HRMS/mobile/android/app/.cxx/RelWithDebInfo/44614b5r/armeabi-v7a/safeareacontext_autolinked_build/CMakeFiles/rebuild_cache.dir
+/home/suyash/HRMS/mobile/android/app/.cxx/RelWithDebInfo/44614b5r/armeabi-v7a/rnscreens_autolinked_build/CMakeFiles/react_codegen_rnscreens.dir
+/home/suyash/HRMS/mobile/android/app/.cxx/RelWithDebInfo/44614b5r/armeabi-v7a/rnscreens_autolinked_build/CMakeFiles/edit_cache.dir
+/home/suyash/HRMS/mobile/android/app/.cxx/RelWithDebInfo/44614b5r/armeabi-v7a/rnscreens_autolinked_build/CMakeFiles/rebuild_cache.dir
