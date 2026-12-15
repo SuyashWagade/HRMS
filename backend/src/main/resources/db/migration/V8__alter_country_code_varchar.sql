@@ -1,0 +1,2 @@
+ALTER TABLE company ALTER COLUMN country_code TYPE VARCHAR(2);
+

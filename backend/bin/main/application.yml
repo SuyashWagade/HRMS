@@ -1,0 +1,63 @@
+server:
+  port: ${SERVER_PORT:8080}
+  forward-headers-strategy: framework
+
+spring:
+  application:
+    name: hrms-backend
+  datasource:
+    url: jdbc:postgresql://${DB_HOST:localhost}:${DB_PORT:5432}/${DB_NAME:hrms}
+    username: ${DB_USER:hrms_app}
+    password: ${DB_PASSWORD:CHANGE_ME_DB_PASSWORD}
+    hikari:
+      maximum-pool-size: 20
+      minimum-idle: 5
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        jdbc:
+          time_zone: UTC
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+    baseline-on-migrate: false
+  data:
+    redis:
+      host: ${REDIS_HOST:localhost}
+      port: ${REDIS_PORT:6379}
+      password: ${REDIS_PASSWORD:CHANGE_ME_REDIS_PASSWORD}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+  endpoint:
+    health:
+      show-details: when_authorized
+
+springdoc:
+  api-docs:
+    path: /api/v1/openapi.json
+  swagger-ui:
+    path: /api/v1/swagger-ui.html
+    enabled: ${SWAGGER_ENABLED:true}
+
+hrms:
+  security:
+    jwt-secret: ${JWT_SECRET:CHANGE_ME_256_BIT_JWT_SECRET_MIN_32_CHARS_LONG_DEV_ONLY}
+    access-token-ttl-minutes: ${JWT_ACCESS_TTL_MIN:15}
+    refresh-token-ttl-days: ${JWT_REFRESH_TTL_DAYS:14}
+    field-encryption-key: ${FIELD_ENCRYPTION_KEY:0123456789abcdef0123456789abcdef}
+    cors-allowed-origins: ${CORS_ALLOWED_ORIGINS:http://localhost:5173,http://localhost:8080}
+  storage:
+    endpoint: ${S3_ENDPOINT:http://localhost:9000}
+    region: ${S3_REGION:ap-south-1}
+    bucket: ${S3_BUCKET:hrms-documents}
+    access-key: ${S3_ACCESS_KEY:hrms_minio_admin}
+    secret-key: ${S3_SECRET_KEY:CHANGE_ME_MINIO_PASSWORD}
+    presign-expiry-minutes: 10
+
